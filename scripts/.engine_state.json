@@ -1,8 +1,8 @@
 {
   "plan_date": "2026-11-29",
-  "slot_a_time": "09:55",
-  "slot_b_time": "12:27",
-  "slot_a_done": true,
-  "slot_b_done": false,
-  "last_run_time": "2026-11-29T10:32:17+09:00"
+  "slot_a_time": "14:07",
+  "slot_b_time": "09:48",
+  "slot_a_done": false,
+  "slot_b_done": true,
+  "last_run_time": "2026-11-29T02:24:30.269129Z"
 }
