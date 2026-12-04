@@ -1,8 +1,5 @@
 {
-  "plan_date": "2026-12-04",
-  "slot_a_time": "09:19",
-  "slot_b_time": "20:45",
-  "slot_a_done": true,
-  "slot_b_done": false,
-  "last_run_time": "2026-12-04T10:21:33"
+  "last_run_time": "2026-12-04T22:00:00.163Z",
+  "current_target_interval": 146,
+  "last_topic": "ai-tech"
 }
