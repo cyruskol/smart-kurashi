@@ -658,3 +658,19 @@ img { max-width: 100%; height: auto; }
   .two-column-panel { grid-template-columns: 1fr; }
   .sk-score { width: 112px; height: 112px; font-size: 2rem; }
 }
+
+/* ===== PROSE MOBILE SAFETY (2026-12-06) ===== */
+.prose { overflow-wrap: break-word; }
+.prose img { max-width: 100%; height: auto; }
+.prose video { max-width: 100%; height: auto; }
+.prose iframe { max-width: 100%; }
+.prose-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.5rem 0; }
+.prose-table-wrap table { border-collapse: collapse; width: 100%; min-width: 540px; font-size: 0.925rem; line-height: 1.6; }
+.prose-table-wrap th, .prose-table-wrap td { border: 1px solid #E7E5E4; padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+.prose-table-wrap thead th { background: #F5F5F4; font-weight: 600; }
+@media (max-width: 768px) {
+  .prose { font-size: 1rem; }
+  .prose h2 { font-size: 1.35rem; }
+  .prose h3 { font-size: 1.15rem; }
+  .prose iframe[src*="youtube"], .prose iframe[src*="youtu.be"] { width: 100%; aspect-ratio: 16 / 9; height: auto; }
+}

@@ -14,6 +14,15 @@ import ReviewTemplate from '@/components/review/ReviewTemplate';
 import PRBanner from '@/components/PRBanner';
 import StickyBuyBar from '@/components/StickyBuyBar';
 
+function ProseTable(props: any) {
+  return (
+    <div className="prose-table-wrap">
+      <table {...props} />
+    </div>
+  );
+}
+
+
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
@@ -230,7 +239,7 @@ export default async function PostPage({ params }: PageProps) {
                   <MDXRemote
                     source={post.content}
                     options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
-                    components={{ RakutenAffiliateTable, a: AffiliateAnchor }}
+                    components={{ RakutenAffiliateTable, a: AffiliateAnchor, table: ProseTable }}
                   />
                 </div>
               </>
