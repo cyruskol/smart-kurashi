@@ -56,6 +56,15 @@ def check_file(path):
         problems.append("missing or empty title")
     if not data.get("date"):
         problems.append("missing date")
+    # GEO completeness is mandatory for new articles (dated on/after
+    # 2026-12-06); older articles are grandfathered and backfilled in batches.
+    if data.get("date") and str(data.get("date")) >= "2026-12-06":
+        desc = data.get("description")
+        if not (isinstance(desc, str) and len(desc.strip()) >= 40):
+            problems.append("new article needs a description of at least 40 chars (GEO)")
+        faq = data.get("faq")
+        if not (isinstance(faq, list) and len(faq) >= 2):
+            problems.append("new article needs faq with at least 2 Q&A entries (GEO)")
     in_code = False
     for line in body.split("\n"):
         if line.lstrip().startswith("```"):
