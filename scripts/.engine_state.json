@@ -1,1 +1,5 @@
-{"plan_date": "2026-12-09", "slot_a_time": "11:00", "slot_b_time": "18:30", "slot_a_done": false, "slot_b_done": false, "last_run_time": "2026-12-09T11:00:00Z"}
+{
+  "last_run_time": "2026-12-17T13:00:00.070Z",
+  "current_target_interval": 147,
+  "last_topic": "ai-tech"
+}
