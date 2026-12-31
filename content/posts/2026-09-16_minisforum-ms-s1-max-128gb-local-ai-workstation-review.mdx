@@ -1,5 +1,4 @@
 ---
-
 title: "MINISFORUM MS-S1 Max 調査レビュー——128GB統合メモリーはローカルAIのクラウド依存を減らせるか"
 description: "MINISFORUM MS-S1 Maxは、AMD Ryzen AI Max+ 395、128GBのLPDDR5X統合メモリー、Radeon 8060S、2TB SSDを、幅約22cmの筐体へ収めたミニワークステーションです。"
 date: "'2026-09-16'"
@@ -12,6 +11,13 @@ heroAlt: "AMD Ryzen AI Max+ 395とRadeon 8060Sを搭載するMINISFORUM MS-S1 Ma
 bodyImage1: "/images/blog/2026-09-16/minisforum-ms-s1-max-unified-memory.jpg"
 bodyImage2: "/images/blog/2026-09-16/minisforum-ms-s1-max-ports.jpg"
 bodyImage3: "/images/blog/2026-09-16/minisforum-ms-s1-max-power.jpg"
+faq:
+  - question: 128GBメモリーならどんな大きなAIモデルも動きますか
+    answer: メモリーへ載ることと快適な速度で処理を終えられることは別です。Windows、常駐ソフト、推論アプリ、入力データ、長いコンテキストのKVキャッシュにもメモリーが必要で、モデルファイル容量だけで「載る」と判断せず、実行時の最大使用量を計測する必要があります。
+  - question: メモリーは後から増設できますか
+    answer: いいえ。LPDDR5Xはオンボードで、後から増設できません。購入時に必要な容量を確定する必要があります。
+  - question: LinuxやProxmox VEで10GbEは安定して使えますか
+    answer: INTERNET Watchの検証では、Proxmox VEでRTL8127がシャットダウン後に見えなくなる事象が報告されています。UEFI設定による回避例もありますが、Linuxサーバー用途ではドライバー確認と完全シャットダウン後の挙動試験を省けません
 ---
 
 

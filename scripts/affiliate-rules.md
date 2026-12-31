@@ -1,0 +1,1 @@
+1|Please update this file with any new affiliate products before proceeding with the cron job.

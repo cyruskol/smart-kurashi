@@ -1,5 +1,5 @@
 ---
-
+---
 title: "Khadas Mind Graphics 2 調査レビュー——RTX 5060 Ti 16GBを足す前に接続帯域と置き場所を決める"
 description: "Khadas Mind Graphics 2は、NVIDIA GeForce RTX 5060 Tiのデスクトップ向けGPUと16GBのGDDR7メモリー、350W電源、映像出力、USBハブ、2.5Gbps有線LAN、SDカードリーダーを一つの筐体へまとめた外付けGPUです。"
 date: "'2026-09-16'"
@@ -12,7 +12,13 @@ heroAlt: "NVIDIA RTX 5060 Ti 16GBを内蔵したKhadas Mind Graphics 2の製品�
 bodyImage1: "/images/blog/2026-09-16/khadas-mind-graphics-2-ports.jpg"
 bodyImage2: "/images/blog/2026-09-16/khadas-mind-graphics-2-mind-link.jpg"
 bodyImage3: "/images/blog/2026-09-16/khadas-mind-graphics-2-creator-use.jpg"
----
+faq:
+  - question: 普通のUSB-C端子へつなげば使えますか
+    answer: 使えるとは限りません。Khadas公式は、Mind以外のPCでThunderbolt 4、Thunderbolt 3またはUSB4を通じてGPU加速すると案内しています。USB-Cの形だけでなく、外付けGPU対応、PCIeトンネリング、OS、ドライバーを確認してください。
+  - question: RTX 5060 Ti 16GBならデスクトップPCと同じ性能ですか
+    answer: 同じGPU名でも接続経路、電力、冷却、CPU、アプリが違います。Mind Graphics 2内部のPCIe 4.0 x8表記と、ホストからThunderbolt経由で届く実効帯域を同一視できません。自分のアプリと接続方式で測る必要があります。
+  - question: ノートPCも充電できますか
+    answer: 公式ページが明記する最大5V／3Aの給電は、特定接続時のUSB-C 10Gbps端子に関する案内です。高性能ノートPCを充電する一般的な65W、100W、140W給電と同じではありません。ホストPC用充電器を別に使う前提で確認します。
 
 
 
