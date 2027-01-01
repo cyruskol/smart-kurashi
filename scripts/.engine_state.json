@@ -2,7 +2,7 @@
   "plan_date": "2027-01-01",
   "slot_a_time": "10:54",
   "slot_b_time": "12:56",
-  "slot_a_done": false,
+  "slot_a_done": true,
   "slot_b_done": false,
-  "last_run_time": "2027-01-01T11:29:02+09:00"
+  "last_run_time": "2027-01-01T12:30:00+09:00"
 }
