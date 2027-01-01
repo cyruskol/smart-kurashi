@@ -1,5 +1,4 @@
 ---
-
 title: "Palit RTX 5080 GamingPro OC 調査レビュー——3スロットでもケース・電源・16GB VRAMを先に決める"
 description: "Palit GeForce RTX 5080 GamingPro OC 16GB、型番NE75080S19T2-GB2031Aは、Blackwell世代のRTX 5080へ3連ファンの大型クーラーを組み合わせた工場出荷時オーバークロックモデルです。"
 date: "'2026-09-11'"
@@ -12,10 +11,16 @@ heroAlt: "Palit GeForce RTX 5080 GamingPro OC 16GBの製品箱と3連ファン�
 bodyImage1: "/images/blog/2026-09-11/palit-rtx5080-gamingpro-oc-dimensions.jpg"
 bodyImage2: "/images/blog/2026-09-11/palit-rtx5080-gamingpro-oc-outputs.jpg"
 bodyImage3: "/images/blog/2026-09-11/palit-rtx5080-gamingpro-oc-cooling.jpg"
+faq:
+  - question: 850W電源があれば必ず使えますか
+    answer: 必ずではありません。NVIDIAの850Wは基準構成に基づくシステム要件です。CPU、増設機器、電源の品質と年数、12V出力、16ピン対応、ケーブル構成で必要な余裕は変わります。
+  - question: 331.9mm対応ケースなら確実に入りますか
+    answer: カード長だけでは決まりません。前面ファンやラジエーターを引いた実効長、カード高127.1mmと16ピンの側面余白、厚さ60mmと下側スロット、挿入経路を確認する必要があります。
+  - question: 16GB VRAMがあれば大きなローカルLLMを何でも動かせますか
+    answer: いいえ。モデル規模、量子化、コンテキスト長、KVキャッシュ、GPUへ載せる層で必要量が変わります。配布元と実行ソフトの必要量を確認し、現在の処理でVRAM不足が起きているか測ってから選びます
 ---
 
-
-
+Palit GeForce RTX 5080 GamingPro OC 16GB、型番NE75080S19T2-GB2031Aは、Blackwell世代のRTX 5080へ3連ファンの大型クーラーを組み合わせた工場出荷時オーバークロックモデルです。
 Palit GeForce RTX 5080 GamingPro OC 16GB、型番NE75080S19T2-GB2031Aは、Blackwell世代のRTX 5080へ3連ファンの大型クーラーを組み合わせた工場出荷時オーバークロックモデルです。16GB GDDR7、DisplayPort 2.1bを3系統、HDMI 2.1bを1系統備え、4Kゲーム、映像制作、3Dレンダリング、画像生成、ローカルAIを一台へ集約したい人には強力な候補です。
 
 ただし、このカードを「RTX 5080の中では比較的収めやすい3スロット品」とだけ見るのは危険です。本体は331.9×127.1×60mmで、補助電源は12V-2x6の16ピンです。カードがケースへ入っても、前面ファンとの間隔、電源ケーブルの曲げ余白、下側スロット、カード支持、排熱経路まで成立しなければ、長時間の高負荷を安心して任せられません。
