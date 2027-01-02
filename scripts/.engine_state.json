@@ -3,8 +3,6 @@
   "slot_a_time": "11:29",
   "slot_b_time": "12:34",
   "slot_a_done": true,
-  "slot_b_done": false,
-  "last_run_time": "2027-01-02T11:44:14.000000+09:00",
-  "current_target_interval": 115,
-  "last_topic": "ai-tech"
+  "slot_b_done": true,
+  "last_run_time": "2027-01-02T13:20:00.000000+09:00"
 }
